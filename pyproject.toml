@@ -1,0 +1,11 @@
+[project]
+name = "federal-holiday-fetcher"
+version = "0.1.0"
+description = "A simple script to scrape federal holidays and dates from the opm.gov website"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "lxml>=6.0.2",
+    "requests>=2.32.5",
+]
